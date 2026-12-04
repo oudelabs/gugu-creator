@@ -1,0 +1,5 @@
+{
+  "name": "gugu-creator",
+  "version": "1.0.0",
+  "description": "Build and validate GUGU camera recipes and WGSL imaging nodes."
+}

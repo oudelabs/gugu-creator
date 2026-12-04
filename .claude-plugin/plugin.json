@@ -1,0 +1,17 @@
+{
+  "name": "gugu-creator",
+  "version": "1.0.0",
+  "description": "Build and validate GUGU camera recipes and WGSL imaging nodes.",
+  "author": {
+    "name": "OUDE",
+    "email": "support@oude.ai",
+    "url": "https://gugu.cam/"
+  },
+  "homepage": "https://github.com/oudelabs/gugu-hub",
+  "repository": "https://github.com/oudelabs/gugu-creator",
+  "keywords": [
+    "camera",
+    "imaging",
+    "GUGU"
+  ]
+}
